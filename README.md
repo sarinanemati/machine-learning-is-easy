@@ -12,10 +12,10 @@ Slides, notebooks and projects for the **Machine Learning Is Easy** YouTube seri
 |---|---------|---------|
 | 1 | What is machine learning? | – |
 | 2 | Python + your ML toolkit | First notebook with pandas |
-| 3 | Your first ML model | **Dublin house prices** with linear regression |
-| 4 | Predicting categories | **SMS spam filter** with logistic regression |
-| 5 | Decision trees + random forests | **Obesity level** prediction |
-| 6 | Collecting + labeling data | **Scraping** hockey teams and Oscar films, then labeling |
+| 3 | Your first ML model | **Dublin house prices** with linear regression(project 1) |
+| 4 | Predicting categories | **SMS spam filter** with logistic regression(project 2) |
+| 5 | Decision trees + random forests | **Obesity level** prediction(project 3) |
+| 6 | Collecting + labeling data | **Scraping** books scraping, then labeling(project 4) |
 | 7 | Data cleaning + feature engineering | *coming soon* |
 | 8 | Model validation | *coming soon* |
 | 9 | Boosting + stacking | *coming soon* |
@@ -55,7 +55,7 @@ Some notebooks download their data, others read a file you provide. Raw data is 
 | Dublin house prices | Reads a local file | [source and license] |
 | SMS spam | Downloads from UCI (or reads a local file) | Almeida, T. & Hidalgo, J. (2011). SMS Spam Collection, UCI Machine Learning Repository. [doi:10.24432/C5CC84](https://doi.org/10.24432/C5CC84). CC BY 4.0 |
 | Obesity level | Reads **your Excel file** (set `EXCEL_PATH`) | [Janosi, A., Steinbrunn, W., Pfisterer, M. & Detrano, R. (1989). Heart Disease, UCI Machine Learning Repository. [doi:10.24432/C52P4X](https://doi.org/10.24432/C52P4X). CC BY 4.0](https://doi.org/10.24432/C5H31Z) |
-| Scrape This Site | **Scrapes live** from [scrapethissite.com](https://www.scrapethissite.com/), a practice sandbox | Read the site's terms before running |
+| books to scrape | **Scrapes live** from [books.toscrape.com](books.toscrape.com), a practice sandbox | Read the site's terms before running |
 
 ---
 
