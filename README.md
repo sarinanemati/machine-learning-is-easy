@@ -16,7 +16,7 @@ Slides, notebooks and projects for the **Machine Learning Is Easy** YouTube seri
 | 4 | Predicting categories | **SMS spam filter** with logistic regression(project 2) |
 | 5 | Decision trees + random forests | **Obesity level** prediction(project 3) |
 | 6 | Collecting + labeling data | **Scraping** books scraping, then labeling(project 4) |
-| 7 | Data cleaning + feature engineering | *coming soon* |
+| 7 | Data cleaning + feature engineering | *data cleaning* Airbnb listing dataset(project 5) |
 | 8 | Model validation | *coming soon* |
 | 9 | Boosting + stacking | *coming soon* |
 | 10 | Hyperparameter tuning | *coming soon* |
