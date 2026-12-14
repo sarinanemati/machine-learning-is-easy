@@ -75,7 +75,7 @@ episodes:
       description: |
         Scrape data from [books.toscrape.com.com](https://books.toscrape.com/), then label it.
    
-   - slug: data-cleaning-and-features
+  - slug: data-cleaning-and-features
     title: Data cleaning + feature engineering
     summary: cleaning data of airbnb listing dataset from dublin then learning about class inbalance
     video: https://youtu.be/MV4OvFB5JdI?si=ymT0cVI_4m5BQX12
@@ -83,16 +83,18 @@ episodes:
     notebook: https://github.com/sarinanemati/machine-learning-is-easy/tree/main/project5
     project:
       title: cleaning data of airbnb dublin dataset
-      description:
-      
-    - slug: model-validation
-     title: Model validation
-     summary: bias-variance trade-off, cross validation,...
-     video: https://youtu.be/MV4OvFB5JdI?si=ymT0cVI_4m5BQX12
-     slides: "machine learning/ML_Is_Easy_Ep08_Model_Validation.pptx"
+      description: |
+        Cleaning data of Airbnb listing dataset from Dublin, then learning about class imbalance.
+
+  - slug: model-validation
+    title: Model validation
+    summary: bias-variance trade-off, cross validation,...
+    video: https://youtu.be/MV4OvFB5JdI?si=ymT0cVI_4m5BQX12
+    slides: "machine learning/ML_Is_Easy_Ep08_Model_Validation.pptx"
+    notebook: null
+    project: null
 
 
-  - { slug: model-validation, title: Model validation, status: soon }
   - { slug: boosting-and-stacking, title: Boosting + stacking, status: soon }
   - { slug: hyperparameter-tuning, title: Hyperparameter tuning, status: soon }
   - { slug: neural-networks, title: Neural networks, status: soon }
