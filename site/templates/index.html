@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="intro">
+  <h1>{{ site.title }}</h1>
+  <p class="lead">{{ site.tagline }}</p>
+  <p>Every episode has a video, a notebook you can read here or run yourself, and a small project. Watch first, then open the notebook.</p>
+</section>
+
+<section>
+  <h2>Episodes</h2>
+  <table class="schedule">
+    <thead><tr><th>#</th><th>Episode</th><th>Project</th></tr></thead>
+    <tbody>
+    {% for ep in episodes %}
+      <tr{% if ep.status == 'soon' %} class="soon"{% endif %}>
+        <td>{{ ep.number }}</td>
+        <td>{% if ep.status == 'soon' %}{{ ep.title }}{% else %}<a href="{{ root }}episodes/{{ ep.slug }}/index.html">{{ ep.title }}</a>{% endif %}</td>
+        <td>{% if ep.status == 'soon' %}Coming soon{% elif ep.project %}{{ ep.project.title }}{% else %}&ndash;{% endif %}</td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</section>
+
+<section>
+  <h2>Run it on your computer</h2>
+  <pre><code>git clone {{ site.repo }}.git
+cd machine-learning-is-easy
+
+python -m venv ml-env
+source ml-env/bin/activate        # Windows: ml-env\Scripts\activate
+
+pip install -r requirements.txt
+jupyter notebook</code></pre>
+  <p>Open the folder of the episode you are watching and run the notebook from top to bottom. Your numbers may differ from the videos because data and library versions change.</p>
+</section>
+{% endblock %}
