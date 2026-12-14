@@ -1,0 +1,87 @@
+# ---- Site settings -------------------------------------------------------
+title: Machine Learning Is Easy
+tagline: A free, beginner-friendly machine learning course in Python. From scratch to real projects.
+youtube_channel: https://www.youtube.com/@buildwithsarina
+youtube_playlist: https://www.youtube.com/playlist?list=PLQdUQTNHcQY4
+repo: https://github.com/sarinanemati/machine-learning-is-easy
+branch: main
+
+# ---- Episodes ------------------------------------------------------------
+# video:    the YouTube video ID (the part after ?v=), or null
+# notebook: path to the .ipynb relative to the repo root, or null
+# Save notebooks WITH their outputs: the site shows them as stored and never runs them.
+episodes:
+  - slug: what-is-machine-learning
+    title: What is machine learning?
+    summary: The big picture, in plain words. What ML is, what it is not, and how the course works.
+    video: null
+    notebook: null
+    project: null
+
+  - slug: python-and-your-toolkit
+    title: Python + your ML toolkit
+    summary: Set up Python, Jupyter and pandas.
+    video: null
+    notebook: null      # e.g. "machine learning/02-pandas.ipynb"
+    project:
+      title: First notebook with pandas
+      description: |
+        Load a table, look around, and answer simple questions with pandas.
+
+  - slug: your-first-model
+    title: Your first ML model
+    summary: Train a model that predicts a number.
+    video: null
+    notebook: null
+    project:
+      title: Dublin house prices
+      description: |
+        Predict house prices in Dublin with **linear regression**.
+
+        - Goal: predict the price from features such as size and location
+        - Skills: train/test split, fitting a model, measuring error
+
+  - slug: predicting-categories
+    title: Predicting categories
+    summary: Classify things into groups.
+    video: null
+    notebook: null
+    project:
+      title: SMS spam filter
+      description: |
+        Build a spam filter with **logistic regression**.
+
+        - Data: SMS Spam Collection (UCI), downloaded by the notebook
+        - Skills: text features, classification, accuracy and precision
+
+  - slug: trees-and-forests
+    title: Decision trees + random forests
+    summary: Models that ask a series of questions.
+    video: null
+    notebook: null
+    project:
+      title: Obesity level prediction
+      description: |
+        Predict obesity level with **decision trees** and **random forests**.
+
+  - slug: collecting-and-labeling-data
+    title: Collecting + labeling data
+    summary: Where data comes from and how to label it.
+    video: null
+    notebook: null
+    project:
+      title: Scraping hockey teams and Oscar films
+      description: |
+        Scrape data from [scrapethissite.com](https://www.scrapethissite.com/), then label it.
+
+        The notebook checks `robots.txt` and waits between requests. Keep those safeguards if you adapt the code.
+
+  - { slug: data-cleaning-and-features, title: Data cleaning + feature engineering, status: soon }
+  - { slug: model-validation, title: Model validation, status: soon }
+  - { slug: boosting-and-stacking, title: Boosting + stacking, status: soon }
+  - { slug: hyperparameter-tuning, title: Hyperparameter tuning, status: soon }
+  - { slug: neural-networks, title: Neural networks, status: soon }
+  - { slug: cnns-and-transfer-learning, title: CNNs + transfer learning, status: soon }
+  - { slug: explainability-and-fairness, title: Explainability + fairness, status: soon }
+  - { slug: first-full-project, title: Your first full project, status: soon }
+  - { slug: ship-your-model, title: Ship your model, status: soon }
