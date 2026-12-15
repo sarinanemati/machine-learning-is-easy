@@ -69,7 +69,7 @@ episodes:
     summary: Where data comes from and how to label it.
     video: https://youtu.be/MmcSlbj5mXA?si=Crld0YsgJ18d2G58
     slides: "machine learning/ML_Is_Easy_Ep06_Collecting_Labeling_Data.pptx"
-    notebook: "project4"
+    notebook: "project4/scraping_labeling_books.ipynb"
     project:
       title: Scraping books data
       description: |
