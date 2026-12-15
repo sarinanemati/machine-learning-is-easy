@@ -1,67 +1,3 @@
-title: Machine Learning Is Easy
-tagline: A free, beginner-friendly machine learning course in Python. From scratch to real projects.
-youtube_channel: https://www.youtube.com/@buildwithsarina
-youtube_playlist: https://www.youtube.com/playlist?list=PLQdUQTNHcQY4
-repo: https://github.com/sarinanemati/machine-learning-is-easy
-branch: main
-
-episodes:
-  - slug: what-is-machine-learning
-    title: What is machine learning?
-    summary: The big picture, in plain words. What ML is, what it is not, and how the course works.
-    video: null
-    slides: "machine learning/ML_Is_Easy_Ep01_What_Is_Machine_Learning.pptx"
-    notebook: null
-    project: null
-
-  - slug: python-and-your-toolkit
-    title: Python + your ML toolkit
-    summary: Set up Python, Jupyter and pandas.
-    video: null
-    slides: "machine learning/ML_Is_Easy_Ep02_Python_ML_Toolkit.pptx"
-    notebook: null 
-    project:
-      title: First notebook with pandas
-      description: |
-        Load a table, look around, and answer simple questions with pandas.
-
-  - slug: your-first-model
-    title: Your first ML model
-    summary: Train a model that predicts a number.
-    video: null
-    slides: "machine learning/ML_Is_Easy_Ep03_Your_First_ML_Model.pptx"
-    notebook: https://github.com/sarinanemati/machine-learning-is-easy/tree/main/project
-    project:
-      title: Dublin house prices
-      description: |
-        Predict house prices in Dublin with **linear regression**.
-
-        - Goal: predict the price from features such as size and location
-        - Skills: train/test split, fitting a model, measuring error
-
-  - slug: predicting-categories
-    title: Predicting categories
-    summary: Classify things into groups.
-    video: null
-    slides: "machine learning/ML_Is_Easy_Ep04_Predicting_Categories.pptx"
-    notebook: https://github.com/sarinanemati/machine-learning-is-easy/tree/main/project2
-    project:
-      title: SMS spam filter
-      description: |
-        Build a spam filter with **logistic regression**.
-
-        - Data: SMS Spam Collection (UCI), downloaded by the notebook
-        - Skills: text features, classification, accuracy and precision
-
-  - slug: trees-and-forests
-    title: Decision trees + random forests
-    summary: Models that ask a series of questions.
-    video: 
-    slides: "machine learning/ML_Is_Easy_Ep05_Decision_Trees_Random_Forests.pptx"
-    notebook: https://github.com/sarinanemati/machine-learning-is-easy/tree/main/project3
-    project:
-      title: Obesity level prediction
-      description: |
         Predict obesity level with **decision trees** and **random forests**.
 
   - slug: collecting-and-labeling-data
@@ -69,18 +5,18 @@ episodes:
     summary: Where data comes from and how to label it.
     video: https://youtu.be/MmcSlbj5mXA?si=Crld0YsgJ18d2G58
     slides: "machine learning/ML_Is_Easy_Ep06_Collecting_Labeling_Data.pptx"
-    notebook: https://github.com/sarinanemati/machine-learning-is-easy/tree/main/project4
+    notebook: "project4"
     project:
       title: Scraping books data
       description: |
-        Scrape data from [books.toscrape.com.com](https://books.toscrape.com/), then label it.
-   
+        Scrape data from [books.toscrape.com](https://books.toscrape.com/), then label it.
+
   - slug: data-cleaning-and-features
     title: Data cleaning + feature engineering
     summary: cleaning data of airbnb listing dataset from dublin then learning about class inbalance
     video: https://youtu.be/MV4OvFB5JdI?si=ymT0cVI_4m5BQX12
     slides: "machine learning/ML_Is_Easy_Ep07_Data_Cleaning_Feature_Engineering.pptx"
-    notebook: https://github.com/sarinanemati/machine-learning-is-easy/tree/main/project5
+    notebook: "project5"
     project:
       title: cleaning data of airbnb dublin dataset
       description: |
@@ -93,7 +29,6 @@ episodes:
     slides: "machine learning/ML_Is_Easy_Ep08_Model_Validation.pptx"
     notebook: null
     project: null
-
 
   - { slug: boosting-and-stacking, title: Boosting + stacking, status: soon }
   - { slug: hyperparameter-tuning, title: Hyperparameter tuning, status: soon }
